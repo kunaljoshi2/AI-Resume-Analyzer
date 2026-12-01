@@ -2,13 +2,16 @@
 
 An AI-powered web app that analyzes your resume against a job description, giving you a match score and actionable keyword feedback.
 
+## Link
+
+https://ai-resume-analyzer-kj.streamlit.app/
+
 ## Features
 
 - Upload your resume as a PDF and paste a job description
 - Get a match score based on TF-IDF vectorization and cosine similarity
 - See matched and missing keywords side by side
 - Download a PDF report of your analysis
-- Track previous scans and monitor improvement over time
 
 ## Tech Stack
 
