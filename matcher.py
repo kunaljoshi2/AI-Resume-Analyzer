@@ -26,7 +26,9 @@ customStopWords = list(ENGLISH_STOP_WORDS) + [
     "training", "technique", "tokenization", "workflow", "stratification",
     "diagnostic", "clinician", "clinical", "patient", "medical", "health",
     "healthcare", "dashboard", "containerized", "degree", "code",
-    "collaboration", "risk", "directly", "cs", "applications", "evaluate", "risk"
+    "collaboration", "risk", "directly", "cs", "applications", "evaluate", "risk",
+    "currently", "finding", "gain", "good", "understanding", "clearly", "control", "experimentation",
+    "science", "track", "summary", "experiment", "experimental", "problem", "exist", "exit"
 ]
 
 def lemmatization(text):
